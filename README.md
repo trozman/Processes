@@ -1,3 +1,5 @@
+This repository was moved to: https://codeberg.org/po3mah/Processes
+
 # Processes
 Various conceptual models and descriptions of (business) processes (BPMN and DMN).
 
